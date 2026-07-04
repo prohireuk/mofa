@@ -1,0 +1,63 @@
+// Prisma v7 schema — connection URLs live in prisma.config.ts, NOT here.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ApplicationStatus {
+  SUBMITTED
+  PROCESSING
+  APPROVED
+  REJECTED
+}
+
+enum VisaType {
+  TOURIST_14_SINGLE
+  TOURIST_30_SINGLE
+  TOURIST_30_MULTI
+  TOURIST_60_SINGLE
+  TRANSIT_96_SINGLE
+}
+
+model VisaApplication {
+  id            String            @id @default(cuid())
+  referenceCode String            @unique
+  status        ApplicationStatus @default(SUBMITTED)
+  visaType      VisaType
+  intendedEntry DateTime
+  email         String
+  phone         String
+  totalFee      Float
+  statusNote    String?
+  visaPdfUrl    String?
+
+  applicants    VisaApplicant[]
+
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+
+  @@index([referenceCode])
+  @@index([email])
+}
+
+model VisaApplicant {
+  id              String          @id @default(cuid())
+  applicationId   String
+  application     VisaApplication @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+
+  fullName        String
+  passportNumber  String
+  nationality     String          @default("")
+  dateOfBirth     DateTime
+  gender          String
+  passportScanUrl String
+  photoUrl        String
+
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+}

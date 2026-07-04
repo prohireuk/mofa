@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --green:        #2e7d32;
+  --green-light:  #43a047;
+  --green-bg:     #e8f5e9;
+  --navy:         #1c2237;
+  --orange:       #e8502a;
+  --orange-dark:  #c94220;
+  --wa-green:     #25a244;
+  --text:         #333333;
+  --muted:        #666666;
+  --border:       #cccccc;
+  --bg:           #f5f5f5;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  /* Prevent horizontal scroll on mobile */
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { color: var(--navy); }
+
+a { text-decoration: none; color: inherit; }
+
+/* ── Responsive images ───────────────────────────────────── */
+img { max-width: 100%; height: auto; }
+
+/* ── Form controls ───────────────────────────────────────── */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--text);
+  background: #fff;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+  /* Prevent zoom on focus in iOS */
+  font-size: max(16px, 14px);
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 2px rgba(46,125,50,0.12);
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn-green {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-block;
+  /* Touch target */
+  min-height: 44px;
+  line-height: 1.4;
+}
+.btn-green:hover { background: #1b5e20; }
+
+.btn-orange {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-block;
+  min-height: 44px;
+}
+.btn-orange:hover { background: var(--orange-dark); }
+
+/* ── Section heading underline accent ────────────────────── */
+.section-heading {
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-weight: 800;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 8px;
+}
+.section-heading::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: var(--green);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.white-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 24px;
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+}
+
+/* ── Mobile-safe table wrapper ───────────────────────────── */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+
+/* ── Utility: stack sections on mobile ───────────────────── */
+@media (max-width: 767px) {
+  section {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  .section-heading {
+    font-size: 1.2rem;
+  }
+}
+
+
