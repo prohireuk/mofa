@@ -340,8 +340,8 @@ export default function ApplyForm({
               <span className="font-bold text-red-600">Note: </span>
               Upload of passport and photograph are not mandatory to complete the visa application
               form. You can provide us these documents later also on email:{" "}
-              <a href="mailto:contact@instadubaivisa.com" className="underline" style={{ color: "#2e7d32" }}>
-                contact@instadubaivisa.com
+              <a href="mailto:prohireuk@gmail.com" className="underline" style={{ color: "#2e7d32" }}>
+                prohireuk@gmail.com
               </a>{" "}
               or on WhatsApp{" "}
               <a href="https://api.whatsapp.com/send?phone=254794637982" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#2e7d32" }}>
