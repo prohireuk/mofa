@@ -59,27 +59,27 @@ export default function CheckoutClient({ data }: Props) {
   };
 
   return (
-    <div className="max-w-6xl mx-auto space-y-6">
+    <div className="max-w-6xl mx-auto space-y-8 px-4 py-10 md:py-14">
 
       {/* Page title */}
-      <div className="text-center mb-2">
-        <h1 className="text-2xl font-black" style={{ color: "#1c2237" }}>
+      <div className="text-center mb-4">
+        <h1 className="text-3xl font-black" style={{ color: "#1c2237" }}>
           Complete Your Payment
         </h1>
-        <p className="text-sm text-gray-500 mt-1">Review your order details before proceeding to payment</p>
+        <p className="text-sm text-gray-500 mt-2">Review your order details before proceeding to payment</p>
       </div>
 
       {/* Main two-column grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
         {/* ─── Left column (2/3 width) ─────────────────────── */}
-        <div className="lg:col-span-2 space-y-5">
+        <div className="lg:col-span-2 space-y-8">
 
           {/* Order Summary */}
           <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-            <div className="p-6 border-b border-gray-100">
+            <div className="p-8 border-b border-gray-100">
               <SectionTitle>Order Summary</SectionTitle>
-              <div className="grid grid-cols-2 gap-4 mt-4 text-sm">
+              <div className="grid grid-cols-2 gap-6 mt-6 text-sm">
                 <div>
                   <span className="text-gray-500 font-medium">Reference ID : </span>
                   <span className="font-bold text-gray-800">{data.referenceCode}</span>
@@ -94,14 +94,14 @@ export default function CheckoutClient({ data }: Props) {
 
           {/* Applicant Details */}
           <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-            <div className="p-6">
+            <div className="p-8">
               <SectionTitle>Applicant Details</SectionTitle>
-              <div className="mt-4 overflow-x-auto rounded-md border border-gray-200">
+              <div className="mt-6 overflow-x-auto rounded-md border border-gray-200">
                 <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr style={{ background: "#2e7d32" }}>
                       {["First Name", "Last Name", "Passport #", "Applied Date", "Action"].map((h) => (
-                        <th key={h} className="px-4 py-3 text-left text-white font-semibold text-xs uppercase tracking-wide">
+                        <th key={h} className="px-5 py-4 text-left text-white font-semibold text-xs uppercase tracking-wide">
                           {h}
                         </th>
                       ))}
@@ -114,11 +114,11 @@ export default function CheckoutClient({ data }: Props) {
                       const lastName = nameParts.slice(1).join(" ") || "—";
                       return (
                         <tr key={a.id} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                          <td className="px-4 py-3 text-gray-700">{firstName}</td>
-                          <td className="px-4 py-3 text-gray-700">{lastName}</td>
-                          <td className="px-4 py-3 text-gray-700 font-mono">{a.passportNumber}</td>
-                          <td className="px-4 py-3 text-gray-700">{appliedDate}</td>
-                          <td className="px-4 py-3">
+                          <td className="px-5 py-4 text-gray-700">{firstName}</td>
+                          <td className="px-5 py-4 text-gray-700">{lastName}</td>
+                          <td className="px-5 py-4 text-gray-700 font-mono">{a.passportNumber}</td>
+                          <td className="px-5 py-4 text-gray-700">{appliedDate}</td>
+                          <td className="px-5 py-4">
                             <Link
                               href={`/apply`}
                               className="flex items-center gap-1 font-semibold text-xs hover:opacity-80 transition-opacity"
@@ -138,28 +138,28 @@ export default function CheckoutClient({ data }: Props) {
           </div>
 
           {/* Payment Method Selection */}
-          <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm p-6">
-            <div className="text-center mb-6">
+          <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm p-8">
+            <div className="text-center mb-8">
               <h2 className="text-xl font-black" style={{ color: "#1c2237" }}>
                 Select Payment Method
               </h2>
-              <div className="w-12 h-1 rounded-full mx-auto mt-2" style={{ background: "#2e7d32" }} />
+              <div className="w-12 h-1 rounded-full mx-auto mt-3" style={{ background: "#2e7d32" }} />
             </div>
 
             {error && (
-              <div className="flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg p-3 mb-5">
+              <div className="flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg p-4 mb-6">
                 <AlertCircle className="h-4 w-4 flex-shrink-0 mt-0.5" />
                 {error}
               </div>
             )}
 
             {/* Flutterwave payment button */}
-            <div className="flex flex-col items-center gap-4">
+            <div className="flex flex-col items-center gap-5">
               <button
                 id="btn-pay-flutterwave"
                 onClick={handleFlutterwavePayment}
                 disabled={paying}
-                className="group relative overflow-hidden w-full max-w-sm rounded-xl text-white font-black text-base py-4 px-6 transition-all duration-200 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-3 shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+                className="group relative overflow-hidden w-full max-w-sm rounded-xl text-white font-black text-base py-5 px-6 transition-all duration-200 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-3 shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                 style={{ background: "linear-gradient(135deg, #f5a623 0%, #f7941d 50%, #e8840e 100%)" }}
               >
                 {paying ? (
@@ -176,7 +176,7 @@ export default function CheckoutClient({ data }: Props) {
               </button>
 
               {/* Accepted cards row */}
-              <div className="flex items-center gap-2 mt-1">
+              <div className="flex items-center gap-2 mt-2">
                 <span className="text-xs text-gray-400 font-medium">Accepted:</span>
                 {["VISA", "MC", "AMEX", "Discover"].map((c) => (
                   <span
@@ -192,7 +192,7 @@ export default function CheckoutClient({ data }: Props) {
           </div>
 
           {/* Security note */}
-          <div className="flex items-center justify-center gap-2 text-xs text-gray-400 pb-2">
+          <div className="flex items-center justify-center gap-2 text-xs text-gray-400 pb-4">
             <Shield className="h-4 w-4" style={{ color: "#2e7d32" }} />
             <span>256-bit SSL encryption · PCI-DSS compliant · Your card details are never stored</span>
           </div>
@@ -201,15 +201,15 @@ export default function CheckoutClient({ data }: Props) {
         {/* ─── Right column — Payment Details ──────────────── */}
         <div className="lg:col-span-1">
           <div className="bg-white border border-gray-200 rounded-lg shadow-sm sticky top-24">
-            <div className="p-6 border-b border-gray-100">
+            <div className="p-8 border-b border-gray-100">
               <SectionTitle>Payment Details</SectionTitle>
             </div>
-            <div className="p-6 space-y-4">
+            <div className="p-8 space-y-6">
               {/* Line item */}
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <p className="text-sm font-semibold text-gray-800">{data.visaLabel}</p>
-                  <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">
+                  <p className="text-xs text-gray-400 mt-1.5 leading-relaxed">
                     Inclusive of (Service Fee + Govt Fee + Applicable Taxes)
                   </p>
                 </div>
@@ -226,7 +226,7 @@ export default function CheckoutClient({ data }: Props) {
                 </p>
               </div>
 
-              <div className="border-t border-gray-100 pt-4 flex items-center justify-between">
+              <div className="border-t border-gray-100 pt-6 flex items-center justify-between">
                 <span className="font-black text-base text-gray-800">Total Amount</span>
                 <span className="font-black text-xl" style={{ color: "#2e7d32" }}>
                   ${data.totalFee}
@@ -238,7 +238,7 @@ export default function CheckoutClient({ data }: Props) {
                 id="btn-pay-flutterwave-sidebar"
                 onClick={handleFlutterwavePayment}
                 disabled={paying}
-                className="w-full rounded-lg py-3.5 text-white font-black text-sm flex items-center justify-center gap-2 transition-all duration-200 hover:opacity-90 disabled:opacity-60 mt-2 shadow-md"
+                className="w-full rounded-lg py-4 text-white font-black text-sm flex items-center justify-center gap-2 transition-all duration-200 hover:opacity-90 disabled:opacity-60 mt-3 shadow-md"
                 style={{ background: "linear-gradient(135deg, #f5a623 0%, #e8840e 100%)" }}
               >
                 {paying ? (
@@ -249,7 +249,7 @@ export default function CheckoutClient({ data }: Props) {
               </button>
 
               {/* Trust badges */}
-              <div className="flex items-center justify-center gap-2 pt-2">
+              <div className="flex items-center justify-center gap-2 pt-3">
                 <CheckCircle2 className="h-4 w-4 flex-shrink-0" style={{ color: "#2e7d32" }} />
                 <span className="text-xs text-gray-400">100% Secure &amp; Trusted</span>
               </div>
@@ -269,7 +269,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
       <h2 className="text-xl font-black" style={{ color: "#1c2237" }}>
         {children}
       </h2>
-      <div className="w-10 h-[3px] rounded-full mt-1.5" style={{ background: "#2e7d32" }} />
+      <div className="w-10 h-[3px] rounded-full mt-2" style={{ background: "#2e7d32" }} />
     </div>
   );
 }

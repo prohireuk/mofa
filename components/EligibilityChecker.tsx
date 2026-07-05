@@ -19,7 +19,7 @@ export default function EligibilityChecker() {
       <div className="flex flex-col sm:flex-row gap-3 items-end">
         {/* Citizen of */}
         <div className="flex-1">
-          <label className="block text-xs font-bold text-white mb-1.5 uppercase tracking-wider">
+          <label className="block text-sm font-bold text-white mb-2 uppercase tracking-wider">
             I am a Citizen of
           </label>
           <div className="relative">
@@ -27,21 +27,21 @@ export default function EligibilityChecker() {
               required
               value={nationality}
               onChange={(e) => setNationality(e.target.value)}
-              className="w-full h-10 px-3 pr-8 text-sm bg-white text-gray-800 border-none outline-none appearance-none rounded-sm"
+              className="w-full h-12 md:h-14 px-4 pr-8 text-sm md:text-base bg-white text-gray-800 border-none outline-none appearance-none rounded-sm"
             >
               <option value="" disabled>Select</option>
               {COUNTRIES.map((c) => (
                 <option key={c} value={c}>{c}</option>
               ))}
             </select>
-            <div className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-gray-500 text-xs">▼</div>
+            <div className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 text-xs">▼</div>
           </div>
         </div>
 
         {/* GO button */}
         <button
           type="submit"
-          className="h-10 px-8 font-black text-white text-sm tracking-widest rounded-sm flex items-center justify-center flex-shrink-0"
+          className="h-12 md:h-14 px-8 md:px-10 font-black text-white text-sm md:text-base tracking-widest rounded-sm flex items-center justify-center flex-shrink-0"
           style={{ background: "#2e7d32" }}
         >
           GO

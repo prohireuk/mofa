@@ -66,38 +66,33 @@ export default function HomePage() {
 
       {/* ── HERO ─────────────────────────────────────────── */}
       <section
-        className="relative w-full"
+        className="relative w-full flex flex-col justify-center min-h-[500px] lg:min-h-[75vh]"
         style={{
           backgroundImage: "url('/dubai-hero.jpg')",
           backgroundSize: "cover",
           backgroundPosition: "center 40%",
         }}
       >
-        <div className="absolute inset-0 bg-black/50" />
-        <div className="relative z-10 max-w-[1400px] mx-auto flex flex-col md:flex-row items-stretch">
+        <div className="absolute inset-0 bg-black/10" />
+        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-4 lg:px-8 py-12 md:py-16 flex flex-col md:flex-row items-center gap-6 lg:gap-10">
           {/* Left dark panel */}
-          <div className="w-full md:flex-1 md:max-w-xl p-6 md:p-8" style={{ background: "rgba(0,0,0,0.78)" }}>
-            <h1 className="text-white text-lg md:text-2xl font-black uppercase tracking-wider mb-5 pb-3 border-b border-white/20">
+          <div className="w-full md:w-1/2 lg:w-[55%] p-8 md:p-10 lg:p-14 rounded-xl shadow-2xl" style={{ background: "rgba(0,0,0,0.85)" }}>
+            <h1 className="text-white text-2xl md:text-3xl font-normal tracking-wide mb-6">
               APPLY VISA NOW
             </h1>
             <EligibilityChecker />
           </div>
           {/* Right light panel */}
-          <div className="w-full md:flex-1 md:max-w-md p-6 md:p-8 flex flex-col justify-center" style={{ background: "rgba(232,245,233,0.92)" }}>
-            <h2 className="text-base md:text-xl font-black uppercase leading-tight mb-3" style={{ color: "#1b5e20" }}>
-              GET <span style={{ color: "#2e7d32" }}>DUBAI VISA</span> EASIER &amp; FASTER
+          <div className="w-full md:w-1/2 lg:w-[45%] p-8 md:p-10 lg:p-14 rounded-xl shadow-2xl" style={{ background: "rgba(232,245,233,0.92)" }}>
+            <h2 className="text-xl md:text-2xl font-light uppercase leading-tight mb-4" style={{ color: "#1b5e20" }}>
+              GET <span className="font-bold" style={{ color: "#068723" }}>DUBAI VISA</span> EASIER &amp; FASTER
             </h2>
-            <p className="text-gray-700 text-sm leading-relaxed mb-3">
-              Our company has vast experience in Dubai Visa processing. With over 50 million visas already issued,
-              you can trust us to deliver YOUR visa in time… always!
+            <p className="text-gray-800 text-sm leading-relaxed mb-4">
+              Our company traces its origins back to 2001 when we opened our first travel agency in Dubai. 
+              Over the past successful years in the travel industry we have gained expertise and specialized 
+              in Dubai Visa processing. With over 50 million Visa to Dubai already issued, you can trust us 
+              to deliver YOUR visa in time… always!
             </p>
-            <ul className="text-gray-700 text-sm space-y-2">
-              {["Less than 0.02% rejection rate", "Processing in 24–72 hours", "100% refund guarantee if rejected"].map((i) => (
-                <li key={i} className="flex items-center gap-2">
-                  <span className="text-green-700 font-black flex-shrink-0">✓</span> {i}
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </section>

@@ -10,7 +10,6 @@ export async function POST(request: Request) {
     // Extact core fields
     const visaType = formData.get("visaType") as VisaTypeValue;
     const nationality = formData.get("nationality") as string;
-    const travelingFrom = (formData.get("travelingFrom") as string) || null;
     const intendedEntryStr = formData.get("intendedEntry") as string;
     const email = formData.get("email") as string;
     const phone = formData.get("phone") as string;
@@ -34,7 +33,6 @@ export async function POST(request: Request) {
         referenceCode,
         visaType,
         intendedEntry,
-        travelingFrom,
         email,
         phone,
         totalFee,
