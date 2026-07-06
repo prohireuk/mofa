@@ -86,7 +86,7 @@ function TrackForm() {
           <button
             disabled={loading}
             className="h-11 px-6 md:px-8 rounded text-white font-bold text-sm tracking-wide whitespace-nowrap"
-            style={{ background: "#2e7d32" }}
+            style={{ background: "#bf0000" }}
           >
             {loading ? "Checking..." : "Track"}
           </button>
@@ -104,7 +104,7 @@ function TrackForm() {
         <div className="space-y-4">
           {/* Status card */}
           <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-            <div className="px-4 py-3" style={{ background: "#2e7d32" }}>
+            <div className="px-4 py-3" style={{ background: "#bf0000" }}>
               <span className="text-white font-bold text-sm uppercase tracking-wide">Application Status</span>
             </div>
             <div className="p-6 flex flex-col sm:flex-row gap-6 items-start">
@@ -137,7 +137,7 @@ function TrackForm() {
                     href={result.visaPdfUrl ?? "#"}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-green inline-flex items-center gap-2 text-xs"
+                    className="btn-red inline-flex items-center gap-2 text-xs"
                   >
                     <Download className="h-4 w-4" /> Download eVisa PDF
                   </a>
@@ -148,7 +148,7 @@ function TrackForm() {
 
           {/* Application details */}
           <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-            <div className="px-4 py-3" style={{ background: "#2e7d32" }}>
+            <div className="px-4 py-3" style={{ background: "#bf0000" }}>
               <span className="text-white font-bold text-sm uppercase tracking-wide">Application Details</span>
             </div>
             <div className="p-8 grid grid-cols-1 sm:grid-cols-2 gap-6 text-[15px]">
@@ -162,7 +162,7 @@ function TrackForm() {
 
           {/* Applicants table */}
           <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-            <div className="px-4 py-3" style={{ background: "#2e7d32" }}>
+            <div className="px-4 py-3" style={{ background: "#bf0000" }}>
               <span className="text-white font-bold text-sm uppercase tracking-wide">
                 Applicants ({result.applicants.length})
               </span>

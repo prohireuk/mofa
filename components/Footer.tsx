@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { ArrowUp, Camera } from "lucide-react";
+import { ArrowUp } from "lucide-react";
 
 export default function Footer() {
   const linksCol1 = [
@@ -36,28 +36,35 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full text-white" style={{ background: "#0a861f" }}>
+    <footer className="w-full text-white backdrop-blur-md" style={{ background: "rgba(192, 25, 25, 0.85)" }}>
       <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col lg:flex-row border-b border-white/20">
-        
+
         {/* Left Column */}
         <div className="w-full lg:w-[40%] lg:pr-10 lg:border-r border-white/20 mb-10 lg:mb-0 flex flex-col gap-6">
-          
+
           {/* Logos */}
           <div className="flex justify-between items-start">
-            <div className="w-20 h-20 rounded-full flex items-center justify-center border-2 border-white text-white font-black text-[10px] leading-tight text-center bg-white/10 shadow-sm">
-              <div>
-                <div>UAE</div>
-                <div>VISA</div>
-              </div>
+            <div
+              className="w-14 h-14 rounded-full flex flex-col items-center justify-center border-4 shadow-md flex-shrink-0"
+              style={{ background: "linear-gradient(135deg,#8c0000,#bf0000)", borderColor: "#8c0000" }}
+            >
+              {/* Dhow boat icon */}
+              <svg viewBox="0 0 40 30" className="w-7 h-7 fill-white opacity-90">
+                <path d="M4 22 Q12 8 24 10 L36 10 L36 12 Q24 12 12 20 Z" />
+                <path d="M8 22 L32 22 Q30 26 20 26 Q10 26 8 22Z" />
+                <line x1="24" y1="10" x2="24" y2="2" stroke="white" strokeWidth="1.5" />
+                <path d="M24 2 Q30 6 24 10" />
+              </svg>
+              <span className="text-white text-[8px] font-black tracking-widest leading-none mt-0.5">UAE VISA</span>
             </div>
-            
+
             <div className="flex gap-2">
               <div className="w-16 h-16 rounded-full border border-yellow-400 bg-yellow-400/20 flex flex-col items-center justify-center text-[10px] font-bold text-center leading-tight shadow-sm">
                 <span className="text-yellow-400">SSL</span>
                 <span>CERTIFIED</span>
               </div>
               <div className="w-16 h-16 rounded-full border border-gray-300 bg-white/10 flex flex-col items-center justify-center text-[10px] font-bold text-center leading-tight shadow-sm">
-                SECURE<br/>PAYMENTS
+                SECURE<br />PAYMENTS
               </div>
             </div>
           </div>
@@ -119,7 +126,7 @@ export default function Footer() {
 
       {/* Bottom Strip */}
       <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-6">
-        
+
         <div className="flex items-center gap-4">
           <span className="text-[15px] font-medium">Payment Method</span>
           <div className="flex items-center gap-1.5">
@@ -131,25 +138,19 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center gap-4">
-          <span className="text-[15px] font-medium">Follow us for news & offers.</span>
-          <div className="flex gap-2">
-            <a href="#" className="w-7 h-7 bg-white text-black flex items-center justify-center rounded-[2px] hover:opacity-80 font-bold text-[15px]">
-              f
-            </a>
-            <a href="#" className="w-7 h-7 bg-white text-black flex items-center justify-center rounded-[2px] hover:opacity-80 font-bold text-[15px]">
-              X
-            </a>
-            <a href="#" className="w-7 h-7 bg-white text-black flex items-center justify-center rounded-[2px] hover:opacity-80 font-bold text-[12px]">
-              in
-            </a>
-            <a href="#" className="w-7 h-7 bg-white text-black flex items-center justify-center rounded-[2px] hover:opacity-80">
-              <Camera className="w-4 h-4" />
-            </a>
+          <span className="text-[15px] font-medium text-white/80">GCC Countries Served:</span>
+          <div className="flex gap-3 text-2xl">
+            <span title="United Arab Emirates" className="hover:scale-115 transition-transform cursor-default">🇦🇪</span>
+            <span title="Saudi Arabia" className="hover:scale-115 transition-transform cursor-default">🇸🇦</span>
+            <span title="Oman" className="hover:scale-115 transition-transform cursor-default">🇴🇲</span>
+            <span title="Qatar" className="hover:scale-115 transition-transform cursor-default">🇶🇦</span>
+            <span title="Kuwait" className="hover:scale-115 transition-transform cursor-default">🇰🇼</span>
+            <span title="Bahrain" className="hover:scale-115 transition-transform cursor-default">🇧🇭</span>
           </div>
-          
-          <button 
-            onClick={scrollToTop} 
-            className="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white hover:bg-gray-800 transition-colors shadow-lg border border-gray-800"
+
+          <button
+            onClick={scrollToTop}
+            className="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white hover:bg-gray-800 transition-colors shadow-lg border border-gray-800 ml-4"
             aria-label="Back to top"
           >
             <ArrowUp className="w-5 h-5" />

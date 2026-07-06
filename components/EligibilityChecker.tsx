@@ -42,7 +42,7 @@ export default function EligibilityChecker() {
         <button
           type="submit"
           className="h-12 md:h-14 px-8 md:px-10 font-black text-white text-sm md:text-base tracking-widest rounded-sm flex items-center justify-center flex-shrink-0"
-          style={{ background: "#2e7d32" }}
+          style={{ background: "#bf0000" }}
         >
           GO
         </button>

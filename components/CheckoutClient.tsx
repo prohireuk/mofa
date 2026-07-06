@@ -99,7 +99,7 @@ export default function CheckoutClient({ data }: Props) {
               <div className="mt-6 overflow-x-auto rounded-md border border-gray-200">
                 <table className="w-full text-sm border-collapse">
                   <thead>
-                    <tr style={{ background: "#2e7d32" }}>
+                    <tr style={{ background: "#bf0000" }}>
                       {["First Name", "Last Name", "Passport #", "Applied Date", "Action"].map((h) => (
                         <th key={h} className="px-5 py-4 text-left text-white font-semibold text-xs uppercase tracking-wide">
                           {h}
@@ -122,7 +122,7 @@ export default function CheckoutClient({ data }: Props) {
                             <Link
                               href={`/apply`}
                               className="flex items-center gap-1 font-semibold text-xs hover:opacity-80 transition-opacity"
-                              style={{ color: "#2e7d32" }}
+                              style={{ color: "#bf0000" }}
                             >
                               <Edit2 className="h-3 w-3" />
                               Edit
@@ -143,7 +143,7 @@ export default function CheckoutClient({ data }: Props) {
               <h2 className="text-xl font-black" style={{ color: "#1c2237" }}>
                 Select Payment Method
               </h2>
-              <div className="w-12 h-1 rounded-full mx-auto mt-3" style={{ background: "#2e7d32" }} />
+              <div className="w-12 h-1 rounded-full mx-auto mt-3" style={{ background: "#bf0000" }} />
             </div>
 
             {error && (
@@ -193,7 +193,7 @@ export default function CheckoutClient({ data }: Props) {
 
           {/* Security note */}
           <div className="flex items-center justify-center gap-2 text-xs text-gray-400 pb-4">
-            <Shield className="h-4 w-4" style={{ color: "#2e7d32" }} />
+            <Shield className="h-4 w-4" style={{ color: "#bf0000" }} />
             <span>256-bit SSL encryption · PCI-DSS compliant · Your card details are never stored</span>
           </div>
         </div>
@@ -220,7 +220,7 @@ export default function CheckoutClient({ data }: Props) {
               <div>
                 <p
                   className="text-[11px] font-bold uppercase tracking-wider"
-                  style={{ color: "#2e7d32" }}
+                  style={{ color: "#bf0000" }}
                 >
                   Additional Service
                 </p>
@@ -228,7 +228,7 @@ export default function CheckoutClient({ data }: Props) {
 
               <div className="border-t border-gray-100 pt-6 flex items-center justify-between">
                 <span className="font-black text-base text-gray-800">Total Amount</span>
-                <span className="font-black text-xl" style={{ color: "#2e7d32" }}>
+                <span className="font-black text-xl" style={{ color: "#bf0000" }}>
                   ${data.totalFee}
                 </span>
               </div>
@@ -250,7 +250,7 @@ export default function CheckoutClient({ data }: Props) {
 
               {/* Trust badges */}
               <div className="flex items-center justify-center gap-2 pt-3">
-                <CheckCircle2 className="h-4 w-4 flex-shrink-0" style={{ color: "#2e7d32" }} />
+                <CheckCircle2 className="h-4 w-4 flex-shrink-0" style={{ color: "#bf0000" }} />
                 <span className="text-xs text-gray-400">100% Secure &amp; Trusted</span>
               </div>
             </div>
@@ -269,7 +269,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
       <h2 className="text-xl font-black" style={{ color: "#1c2237" }}>
         {children}
       </h2>
-      <div className="w-10 h-[3px] rounded-full mt-2" style={{ background: "#2e7d32" }} />
+      <div className="w-10 h-[3px] rounded-full mt-2" style={{ background: "#bf0000" }} />
     </div>
   );
 }

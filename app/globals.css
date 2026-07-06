@@ -2,9 +2,10 @@
 @import "tailwindcss";
 
 :root {
-  --green:        #2e7d32;
-  --green-light:  #43a047;
-  --green-bg:     #e8f5e9;
+  --red:          #bf0000;
+  --red-light:    #d92525;
+  --red-bg:       #fff0f0;
+  --red-dark:     #8c0000;
   --navy:         #1c2237;
   --orange:       #e8502a;
   --orange-dark:  #c94220;
@@ -13,6 +14,14 @@
   --muted:        #666666;
   --border:       #cccccc;
   --bg:           #f5f5f5;
+}
+
+@theme {
+  --color-red-50: #fff0f0;
+  --color-red-100: #ffe0e0;
+  --color-red-600: #d92525;
+  --color-red-700: #bf0000;
+  --color-red-800: #8c0000;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -59,13 +68,13 @@ textarea {
   font-size: max(16px, 14px);
 }
 input:focus, select:focus, textarea:focus {
-  border-color: var(--green);
-  box-shadow: 0 0 0 2px rgba(46,125,50,0.12);
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px rgba(191,0,0,0.12);
 }
 
 /* ── Buttons ─────────────────────────────────────────────── */
-.btn-green {
-  background: var(--green);
+.btn-red {
+  background: var(--red);
   color: #fff;
   border: none;
   border-radius: 4px;
@@ -79,7 +88,7 @@ input:focus, select:focus, textarea:focus {
   min-height: 44px;
   line-height: 1.4;
 }
-.btn-green:hover { background: #1b5e20; }
+.btn-red:hover { background: var(--red-dark); }
 
 .btn-orange {
   background: var(--orange);
@@ -109,7 +118,7 @@ input:focus, select:focus, textarea:focus {
   display: block;
   width: 50px;
   height: 3px;
-  background: var(--green);
+  background: var(--red);
   margin: 8px auto 0;
   border-radius: 2px;
 }

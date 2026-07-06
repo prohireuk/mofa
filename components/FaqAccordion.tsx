@@ -46,7 +46,7 @@ export default function FaqAccordion() {
           >
             <span>{faq.q}</span>
             {open === i
-              ? <ChevronUp className="h-4 w-4 text-green-700 flex-shrink-0" />
+              ? <ChevronUp className="h-4 w-4 text-red-700 flex-shrink-0" />
               : <ChevronDown className="h-4 w-4 text-gray-400 flex-shrink-0" />
             }
           </button>

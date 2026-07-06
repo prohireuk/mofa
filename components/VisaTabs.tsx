@@ -16,8 +16,8 @@ export default function VisaTabs() {
             key={vt.value}
             onClick={() => setActive(i)}
             className={`flex-shrink-0 px-4 py-3 text-xs font-bold whitespace-nowrap transition-colors cursor-pointer border-b-2 ${active === i
-                ? "border-green-700 text-green-700 bg-green-50"
-                : "border-transparent text-gray-600 hover:text-green-700 hover:bg-gray-50"
+                ? "border-red-700 text-red-700 bg-red-50"
+                : "border-transparent text-gray-600 hover:text-red-700 hover:bg-gray-50"
               }`}
           >
             {vt.label}
@@ -28,7 +28,7 @@ export default function VisaTabs() {
       {/* Tab content */}
       <div className="p-6 grid md:grid-cols-3 gap-6">
         <div className="md:col-span-2 space-y-3">
-          <h3 className="font-bold text-base" style={{ color: "#2e7d32" }}>
+          <h3 className="font-bold text-base" style={{ color: "#bf0000" }}>
             {v.label}
           </h3>
           <p className="text-sm text-gray-600 leading-relaxed">{v.blurb}</p>
@@ -48,7 +48,7 @@ export default function VisaTabs() {
         <div className="flex flex-col items-center justify-center gap-4 border-l border-gray-100 pl-6">
           <Link
             href={`/apply?visaType=${v.value}`}
-            className="btn-green text-sm px-6 py-2.5 text-center"
+            className="btn-red text-sm px-6 py-2.5 text-center"
           >
             Apply Now
           </Link>

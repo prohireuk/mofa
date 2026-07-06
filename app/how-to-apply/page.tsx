@@ -44,10 +44,10 @@ export default function HowToApplyPage() {
         <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-16">
-            <h1 className="text-4xl font-bold" style={{ color: "#2e7d32" }}>
-              How to Apply <span className="text-green-800">Dubai Visa</span>
+            <h1 className="text-4xl font-bold" style={{ color: "#bf0000" }}>
+              How to Apply <span className="text-red-800">Dubai Visa</span>
             </h1>
-            <div className="h-1 w-24 mx-auto mt-4 rounded" style={{ background: "#2e7d32" }}></div>
+            <div className="h-1 w-24 mx-auto mt-4 rounded" style={{ background: "#bf0000" }}></div>
           </div>
 
           {/* Steps */}
@@ -57,19 +57,19 @@ export default function HowToApplyPage() {
                 
                 {/* Desktop Tab Column */}
                 <div className="hidden md:flex flex-shrink-0 w-48 items-start pt-8 border-r border-gray-100 bg-gray-50/50">
-                  <div className="w-full py-4 text-white font-black text-2xl flex items-center justify-center shadow-sm rounded-r-full mr-4" style={{ background: "#2e7d32" }}>
+                  <div className="w-full py-4 text-white font-black text-2xl flex items-center justify-center shadow-sm rounded-r-full mr-4" style={{ background: "#bf0000" }}>
                     Step {step.num}
                   </div>
                 </div>
 
                 {/* Mobile Tab */}
-                <div className="md:hidden text-white font-black text-xl px-6 py-4" style={{ background: "#2e7d32" }}>
+                <div className="md:hidden text-white font-black text-xl px-6 py-4" style={{ background: "#bf0000" }}>
                   Step {step.num}
                 </div>
 
                 {/* Content Area */}
                 <div className="flex-1 p-6 md:p-10 flex flex-col justify-center">
-                  <h2 className="text-2xl font-normal mb-4" style={{ color: "#2e7d32" }}>
+                  <h2 className="text-2xl font-normal mb-4" style={{ color: "#bf0000" }}>
                     {step.title}
                   </h2>
                   <p className="text-gray-700 text-[15px] font-medium leading-relaxed">
@@ -85,7 +85,7 @@ export default function HowToApplyPage() {
             <Link
               href="/apply"
               className="inline-block px-12 py-4 rounded text-white font-bold text-lg shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
-              style={{ background: "#2e7d32" }}
+              style={{ background: "#bf0000" }}
             >
               Apply Now
             </Link>

@@ -239,7 +239,7 @@ export default function ApplyForm({
       {applicants.map((app, idx) => (
         <div key={idx}>
           {/* Passport details header */}
-          <div className="flex items-center justify-between px-6 py-4" style={{ background: "#2e7d32" }}>
+          <div className="flex items-center justify-between px-6 py-4" style={{ background: "#bf0000" }}>
             <span className="text-white font-bold text-[15px] tracking-wide">
               {idx === 0 ? "Passport Details" : `Applicant #${idx + 1} — Passport Details`}
             </span>
@@ -305,7 +305,7 @@ export default function ApplyForm({
             {/* File uploads — side by side */}
             <div>
               <label className="form-label">Colored Passport Copy</label>
-              <label className="border border-dashed border-gray-300 rounded bg-gray-50 p-4 flex flex-col items-center cursor-pointer hover:border-green-600 transition-colors relative h-[76px] justify-center">
+              <label className="border border-dashed border-gray-300 rounded bg-gray-50 p-4 flex flex-col items-center cursor-pointer hover:border-red-600 transition-colors relative h-[76px] justify-center">
                 <Upload className="h-5 w-5 text-gray-400 mb-1" />
                 <span className="text-xs text-gray-500 text-center">
                   {app.passportScan ? app.passportScan.name : "Choose File · JPG / PNG / PDF"}
@@ -321,7 +321,7 @@ export default function ApplyForm({
 
             <div>
               <label className="form-label">Colored Photograph</label>
-              <label className="border border-dashed border-gray-300 rounded bg-gray-50 p-4 flex flex-col items-center cursor-pointer hover:border-green-600 transition-colors relative h-[76px] justify-center">
+              <label className="border border-dashed border-gray-300 rounded bg-gray-50 p-4 flex flex-col items-center cursor-pointer hover:border-red-600 transition-colors relative h-[76px] justify-center">
                 <Upload className="h-5 w-5 text-gray-400 mb-1" />
                 <span className="text-xs text-gray-500 text-center">
                   {app.photo ? app.photo.name : "Choose File · White background (JPG/PNG)"}
@@ -340,11 +340,11 @@ export default function ApplyForm({
               <span className="font-bold text-red-600">Note: </span>
               Upload of passport and photograph are not mandatory to complete the visa application
               form. You can provide us these documents later also on email:{" "}
-              <a href="mailto:prohireuk@gmail.com" className="underline" style={{ color: "#2e7d32" }}>
+              <a href="mailto:prohireuk@gmail.com" className="underline" style={{ color: "#bf0000" }}>
                 prohireuk@gmail.com
               </a>{" "}
               or on WhatsApp{" "}
-              <a href="https://api.whatsapp.com/send?phone=254794637982" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#2e7d32" }}>
+              <a href="https://api.whatsapp.com/send?phone=254794637982" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#bf0000" }}>
                 +254 794 637 982
               </a>
             </div>
@@ -360,7 +360,7 @@ export default function ApplyForm({
             type="button"
             onClick={addApplicant}
             className="flex items-center gap-2 text-sm font-semibold cursor-pointer hover:opacity-80 transition-opacity"
-            style={{ color: "#2e7d32" }}
+            style={{ color: "#bf0000" }}
           >
             <Plus className="h-4 w-4" /> Add Another Applicant
           </button>
@@ -370,17 +370,6 @@ export default function ApplyForm({
       {/* ── ORDER SUMMARY + SUBMIT ────────────────────────── */}
       <div className="bg-white border border-gray-200 border-t-0 p-6 space-y-5">
         {/* Fee summary */}
-        <div className="bg-gray-50 border border-gray-200 rounded-lg p-4 flex justify-between items-center">
-          <div className="text-sm">
-            <p className="font-semibold text-gray-800">{selectedVisa.label}</p>
-            <p className="text-gray-500 text-xs">{applicants.length} applicant(s) × ${selectedVisa.price} USD</p>
-          </div>
-          <div className="text-right">
-            <p className="text-xs text-gray-400 font-semibold uppercase tracking-wide">Total</p>
-            <p className="text-2xl font-black" style={{ color: "#e8502a" }}>${totalFee} <span className="text-xs font-normal text-gray-400">USD</span></p>
-          </div>
-        </div>
-
         {/* Terms checkbox */}
         <label className="flex items-start gap-3 cursor-pointer text-sm text-gray-600">
           <input
@@ -392,7 +381,7 @@ export default function ApplyForm({
           />
           <span>
             I agree to the{" "}
-            <span className="font-semibold" style={{ color: "#2e7d32" }}>terms and conditions</span>{" "}
+            <span className="font-semibold" style={{ color: "#bf0000" }}>terms and conditions</span>{" "}
             and confirm that all provided details are accurate and match the official passport documents.
           </span>
         </label>
@@ -407,7 +396,7 @@ export default function ApplyForm({
         <button
           type="submit"
           disabled={submitting}
-          className="btn-green w-full py-3.5 text-sm disabled:opacity-60"
+          className="btn-red w-full py-3.5 text-sm disabled:opacity-60"
         >
           {submitting ? "Submitting Application..." : `Submit Application`}
         </button>
@@ -422,7 +411,7 @@ export default function ApplyForm({
 
 function SectionHeader({ label }: { label: string }) {
   return (
-    <div className="px-6 py-4" style={{ background: "#2e7d32" }}>
+    <div className="px-6 py-4" style={{ background: "#bf0000" }}>
       <span className="text-white font-bold text-[15px] tracking-wide">{label}</span>
     </div>
   );

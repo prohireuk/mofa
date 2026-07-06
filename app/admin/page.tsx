@@ -110,7 +110,7 @@ export default function AdminPage() {
       <div className="flex min-h-screen items-center justify-center bg-gray-100 px-4">
         <div className="bg-white border border-gray-200 rounded-lg shadow-lg p-8 w-full max-w-sm space-y-5">
           <div className="text-center">
-            <div className="w-14 h-14 rounded-full flex items-center justify-center text-white text-xs font-black mx-auto mb-3" style={{ background: "#2e7d32" }}>
+            <div className="w-14 h-14 rounded-full flex items-center justify-center text-white text-xs font-black mx-auto mb-3" style={{ background: "#bf0000" }}>
               UAE<br />VISA
             </div>
             <h1 className="text-xl font-black" style={{ color: "#1c2237" }}>Admin Login</h1>
@@ -122,7 +122,7 @@ export default function AdminPage() {
               <input required type="password" placeholder="••••••••" value={password} onChange={(e) => setPassword(e.target.value)} />
             </div>
             {authError && <p className="text-xs text-red-600 bg-red-50 border border-red-200 rounded p-2">{authError}</p>}
-            <button type="submit" disabled={authLoading} className="btn-green w-full py-3 disabled:opacity-50">
+            <button type="submit" disabled={authLoading} className="btn-red w-full py-3 disabled:opacity-50">
               {authLoading ? "Signing in..." : "Sign In"}
             </button>
           </form>
@@ -137,7 +137,7 @@ export default function AdminPage() {
       {/* Admin nav */}
       <header className="bg-white border-b border-gray-200 shadow-sm px-6 py-3 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-full flex items-center justify-center text-white text-[10px] font-black" style={{ background: "#2e7d32" }}>UAE</div>
+          <div className="w-9 h-9 rounded-full flex items-center justify-center text-white text-[10px] font-black" style={{ background: "#bf0000" }}>UAE</div>
           <div>
             <p className="font-bold text-sm" style={{ color: "#1c2237" }}>UAEVisa Admin</p>
             <p className="text-xs text-gray-400">Control Desk</p>
@@ -176,7 +176,7 @@ export default function AdminPage() {
             </div>
             <div className="flex gap-2 flex-wrap">
               {["ALL", "SUBMITTED", "PROCESSING", "APPROVED", "REJECTED"].map((s) => (
-                <button key={s} onClick={() => setStatusFilter(s)} className={`text-[10px] font-bold px-3 py-1.5 rounded border transition-colors cursor-pointer ${statusFilter === s ? "text-white border-transparent" : "text-gray-600 border-gray-200 bg-white hover:bg-gray-50"}`} style={statusFilter === s ? { background: "#2e7d32" } : undefined}>
+                <button key={s} onClick={() => setStatusFilter(s)} className={`text-[10px] font-bold px-3 py-1.5 rounded border transition-colors cursor-pointer ${statusFilter === s ? "text-white border-transparent" : "text-gray-600 border-gray-200 bg-white hover:bg-gray-50"}`} style={statusFilter === s ? { background: "#bf0000" } : undefined}>
                   {s}
                 </button>
               ))}
@@ -211,7 +211,7 @@ export default function AdminPage() {
                         </span>
                       </td>
                       <td className="px-4 py-3">
-                        <button onClick={() => openApp(app)} className="flex items-center gap-1 text-xs font-bold cursor-pointer hover:underline" style={{ color: "#2e7d32" }}>
+                        <button onClick={() => openApp(app)} className="flex items-center gap-1 text-xs font-bold cursor-pointer hover:underline" style={{ color: "#bf0000" }}>
                           Review <ChevronRight className="h-3.5 w-3.5" />
                         </button>
                       </td>
@@ -228,12 +228,12 @@ export default function AdminPage() {
       {selected && (
         <div className="fixed inset-0 z-50 flex items-stretch justify-end bg-black/40">
           <div className="w-full max-w-xl bg-white shadow-2xl overflow-y-auto flex flex-col">
-            <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100" style={{ background: "#2e7d32" }}>
+            <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100" style={{ background: "#bf0000" }}>
               <div>
                 <p className="text-white font-bold text-sm">Application: {selected.referenceCode}</p>
-                <p className="text-green-200 text-xs mt-0.5">{selected.email}</p>
+                <p className="text-red-200 text-xs mt-0.5">{selected.email}</p>
               </div>
-              <button onClick={() => setSelected(null)} className="text-white hover:text-green-200 cursor-pointer"><X className="h-5 w-5" /></button>
+              <button onClick={() => setSelected(null)} className="text-white hover:text-red-200 cursor-pointer"><X className="h-5 w-5" /></button>
             </div>
 
             <div className="p-8 space-y-8 flex-grow">
@@ -282,7 +282,7 @@ export default function AdminPage() {
                 {editStatus === "APPROVED" && (
                   <div>
                     <label className="form-label">Upload Approved eVisa PDF</label>
-                    <label className="border border-dashed border-gray-300 rounded p-3 flex items-center gap-2 cursor-pointer hover:border-green-600">
+                    <label className="border border-dashed border-gray-300 rounded p-3 flex items-center gap-2 cursor-pointer hover:border-red-600">
                       <Upload className="h-4 w-4 text-gray-400" />
                       <span className="text-xs text-gray-500">{editPdf ? editPdf.name : "Click to upload PDF"}</span>
                       <input type="file" accept=".pdf" className="hidden" onChange={(e) => setEditPdf(e.target.files?.[0] ?? null)} />
@@ -290,7 +290,7 @@ export default function AdminPage() {
                   </div>
                 )}
                 {updateMsg && <p className="text-xs font-semibold">{updateMsg}</p>}
-                <button type="submit" disabled={updating} className="btn-green w-full py-2.5 text-sm disabled:opacity-50">
+                <button type="submit" disabled={updating} className="btn-red w-full py-2.5 text-sm disabled:opacity-50">
                   {updating ? "Saving..." : "Save & Update"}
                 </button>
               </form>

@@ -6,6 +6,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import VisaTabs from "@/components/VisaTabs";
 import { VISA_TYPES } from "@/lib/visa";
 import { CheckCircle } from "lucide-react";
+import Image from "next/image";
 
 // ---------- Data ----------
 const HOW_TO_STEPS = [
@@ -46,17 +47,17 @@ const NOTES = [
 ];
 
 const COUNTRIES_GRID = [
-  "Afghanistan","Albania","Algeria","Argentina","Armenia","Australia","Austria","Azerbaijan",
-  "Bahamas","Bangladesh","Belarus","Belgium","Brazil","Brunei","Bulgaria","Cambodia","Canada",
-  "Chile","China","Colombia","Croatia","Cuba","Cyprus","Czech Republic","Denmark","Egypt",
-  "Estonia","Ethiopia","Fiji","Finland","France","Germany","Ghana","Greece","Hungary","Iceland",
-  "India","Indonesia","Iran","Iraq","Ireland","Israel","Italy","Jamaica","Japan","Jordan",
-  "Kazakhstan","Kenya","Latvia","Lebanon","Libya","Lithuania","Malaysia","Mexico","Morocco",
-  "Myanmar","Nepal","Netherlands","New Zealand","Nigeria","Norway","Pakistan","Peru","Philippines",
-  "Poland","Portugal","Romania","Russia","Saudi Arabia","Senegal","Singapore","South Africa",
-  "South Korea","Spain","Sri Lanka","Sudan","Sweden","Switzerland","Syria","Tanzania","Thailand",
-  "Turkey","Uganda","Ukraine","United Kingdom (UK)","United States of America (USA)","Uruguay",
-  "Uzbekistan","Venezuela","Vietnam","Yemen","Zambia","Zimbabwe",
+  "Afghanistan", "Albania", "Algeria", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan",
+  "Bahamas", "Bangladesh", "Belarus", "Belgium", "Brazil", "Brunei", "Bulgaria", "Cambodia", "Canada",
+  "Chile", "China", "Colombia", "Croatia", "Cuba", "Cyprus", "Czech Republic", "Denmark", "Egypt",
+  "Estonia", "Ethiopia", "Fiji", "Finland", "France", "Germany", "Ghana", "Greece", "Hungary", "Iceland",
+  "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy", "Jamaica", "Japan", "Jordan",
+  "Kazakhstan", "Kenya", "Latvia", "Lebanon", "Libya", "Lithuania", "Malaysia", "Mexico", "Morocco",
+  "Myanmar", "Nepal", "Netherlands", "New Zealand", "Nigeria", "Norway", "Pakistan", "Peru", "Philippines",
+  "Poland", "Portugal", "Romania", "Russia", "Saudi Arabia", "Senegal", "Singapore", "South Africa",
+  "South Korea", "Spain", "Sri Lanka", "Sudan", "Sweden", "Switzerland", "Syria", "Tanzania", "Thailand",
+  "Turkey", "Uganda", "Ukraine", "United Kingdom (UK)", "United States of America (USA)", "Uruguay",
+  "Uzbekistan", "Venezuela", "Vietnam", "Yemen", "Zambia", "Zimbabwe",
 ];
 
 export default function HomePage() {
@@ -83,14 +84,14 @@ export default function HomePage() {
             <EligibilityChecker />
           </div>
           {/* Right light panel */}
-          <div className="w-full md:w-1/2 lg:w-[45%] p-8 md:p-10 lg:p-14 rounded-xl shadow-2xl" style={{ background: "rgba(232,245,233,0.92)" }}>
-            <h2 className="text-xl md:text-2xl font-light uppercase leading-tight mb-4" style={{ color: "#1b5e20" }}>
-              GET <span className="font-bold" style={{ color: "#068723" }}>DUBAI VISA</span> EASIER &amp; FASTER
+          <div className="w-full md:w-1/2 lg:w-[45%] p-8 md:p-10 lg:p-14 rounded-xl shadow-2xl" style={{ background: "rgba(255,240,240,0.92)" }}>
+            <h2 className="text-xl md:text-2xl font-light uppercase leading-tight mb-4" style={{ color: "#8c0000" }}>
+              GET <span className="font-bold" style={{ color: "#bf0000" }}>DUBAI VISA</span> EASIER &amp; FASTER
             </h2>
             <p className="text-gray-800 text-sm leading-relaxed mb-4">
-              Our company traces its origins back to 2001 when we opened our first travel agency in Dubai. 
-              Over the past successful years in the travel industry we have gained expertise and specialized 
-              in Dubai Visa processing. With over 50 million Visa to Dubai already issued, you can trust us 
+              Our company traces its origins back to 2001 when we opened our first travel agency in Dubai.
+              Over the past successful years in the travel industry we have gained expertise and specialized
+              in Dubai Visa processing. With over 50 million Visa to Dubai already issued, you can trust us
               to deliver YOUR visa in time… always!
             </p>
           </div>
@@ -107,7 +108,7 @@ export default function HomePage() {
               <div key={i} className="flex flex-col items-center gap-4">
                 <div
                   className="w-16 h-16 md:w-20 md:h-20 rounded-full flex items-center justify-center text-white font-black text-xl md:text-2xl"
-                  style={{ background: "#2e7d32" }}
+                  style={{ background: "#bf0000" }}
                 >
                   {s.num}
                 </div>
@@ -121,7 +122,7 @@ export default function HomePage() {
       </section>
 
       {/* ── STATS BANNER ─────────────────────────────────── */}
-      <section className="py-10 md:py-12 px-4 md:px-6" style={{ background: "#f0f7f0" }}>
+      <section className="py-10 md:py-12 px-4 md:px-6" style={{ background: "var(--red-bg)" }}>
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-sm md:text-base font-semibold text-gray-800 leading-relaxed max-w-5xl mx-auto">
             We have become the world's largest supplier of online UAE visas, successfully processing
@@ -140,19 +141,27 @@ export default function HomePage() {
             <h2 className="section-heading text-left" style={{ textAlign: "left" }}>
               Why UAEVisa?
             </h2>
-            <div className="h-1 w-16 mt-3 mb-6 md:mb-8 rounded" style={{ background: "#2e7d32" }} />
+            <div className="h-1 w-16 mt-3 mb-6 md:mb-8 rounded" style={{ background: "#bf0000" }} />
             <ul className="space-y-3 md:space-y-4">
               {WHY_US.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-sm md:text-base text-gray-700">
-                  <CheckCircle className="h-5 w-5 mt-0.5 flex-shrink-0" style={{ color: "#2e7d32" }} />
+                  <CheckCircle className="h-5 w-5 mt-0.5 flex-shrink-0" style={{ color: "#bf0000" }} />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-xl overflow-hidden shadow-2xl">
-            <img src="/dubai-hero.jpg" alt="Dubai skyline" className="w-full h-64 md:h-96 object-cover" />
-            <div className="p-4 md:p-6 bg-gray-50 border-t border-gray-200">
+          <div className="rounded-xl overflow-hidden shadow-2xl h-full flex flex-col">
+            <div className="relative w-full flex-1 min-h-[280px] md:min-h-[320px]">
+              <Image
+                src="/dubai-hero.jpg"
+                alt="Dubai skyline"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 45vw"
+              />
+            </div>
+            <div className="p-4 md:p-6 bg-gray-50 border-t border-gray-200 flex items-center">
               <p className="text-sm text-gray-600 leading-relaxed font-medium">
                 Dubai is the world's most loved playground among tourists. Apply your Dubai eVisa
                 online today and explore all seven UAE Emirates.
@@ -205,7 +214,7 @@ export default function HomePage() {
                 <Link
                   key={c}
                   href={`/apply?nationality=${encodeURIComponent(c)}`}
-                  className="text-xs md:text-sm text-gray-600 hover:text-green-700 hover:underline py-1 font-medium"
+                  className="text-xs md:text-sm text-gray-600 hover:text-red-700 hover:underline py-1 font-medium"
                 >
                   {c}
                 </Link>
@@ -225,7 +234,7 @@ export default function HomePage() {
                 <li key={i} className="flex gap-3 md:gap-4 text-sm md:text-base text-gray-800 font-medium items-start">
                   <span
                     className="flex-shrink-0 w-7 h-7 md:w-8 md:h-8 rounded-full text-white text-xs md:text-sm font-black flex items-center justify-center shadow-sm"
-                    style={{ background: "#2e7d32" }}
+                    style={{ background: "#bf0000" }}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -249,7 +258,7 @@ export default function HomePage() {
       <section className="bg-white py-12 md:py-16 px-4 md:px-6">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-start">
           <div>
-            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#2e7d32" }}>
+            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#bf0000" }}>
               Pre-Requisites for Applying for an Online Dubai Visa
             </h2>
             <div className="mt-4 text-sm text-gray-700 space-y-4 leading-relaxed">
@@ -263,23 +272,31 @@ export default function HomePage() {
             </div>
           </div>
           <div className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
-            <img src="/dubai-hero.jpg" alt="UAE eVisa" className="w-full h-56 md:h-72 object-cover" />
+            <div className="relative w-full flex-1 min-h-[280px] md:min-h-[320px]">
+              <Image
+                src="/dubai-hero.jpg"
+                alt="Dubai skyline"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 45vw"
+              />
+            </div>
             <div className="bg-gray-50 p-4 text-center">
               <p className="text-xs text-gray-500 font-semibold uppercase tracking-wide">United Arab Emirates · Ministry of Interior</p>
-              <p className="text-lg font-black mt-2" style={{ color: "#2e7d32" }}>eVisa — إلكتروني تأشيرة</p>
+              <p className="text-lg font-black mt-2" style={{ color: "#bf0000" }}>eVisa — إلكتروني تأشيرة</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* ── DUBAI FACTS AND FIGURES ──────────────────────── */}
-      <section className="py-12 md:py-16 px-4 md:px-6" style={{ background: "#f0f7f0" }}>
+      <section className="py-12 md:py-16 px-4 md:px-6" style={{ background: "var(--red-bg)" }}>
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div className="rounded-2xl overflow-hidden shadow-lg">
             <img src="/dubai-hero.jpg" alt="Dubai Skyline" className="w-full h-48 md:h-64 object-cover" style={{ filter: "saturate(0.7) hue-rotate(200deg)" }} />
           </div>
           <div>
-            <h2 className="text-lg md:text-xl font-black uppercase mb-4 pb-2 border-b-2 border-gray-300" style={{ color: "#2e7d32" }}>
+            <h2 className="text-lg md:text-xl font-black uppercase mb-4 pb-2 border-b-2 border-gray-300" style={{ color: "#bf0000" }}>
               Dubai Facts and Figures
             </h2>
             <div className="overflow-x-auto">
@@ -311,7 +328,7 @@ export default function HomePage() {
       <section className="bg-white py-12 md:py-16 px-4 md:px-6">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-start">
           <div>
-            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#2e7d32" }}>
+            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#bf0000" }}>
               Benefits of E-Visa Over Sticker Visa
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm text-gray-700">
@@ -328,7 +345,7 @@ export default function HomePage() {
                 "Simple way to track the status of an application with a reference number",
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-2.5">
-                  <span className="mt-0.5 flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] font-black" style={{ background: "#2e7d32" }}>✓</span>
+                  <span className="mt-0.5 flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center text-white text-[9px] font-black" style={{ background: "#bf0000" }}>✓</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -341,9 +358,9 @@ export default function HomePage() {
       </section>
 
       {/* ── DUBAI TOURIST E-VISA ─────────────────────────── */}
-      <section className="py-12 md:py-16 px-4 md:px-6" style={{ background: "#e8f5e9" }}>
+      <section className="py-12 md:py-16 px-4 md:px-6" style={{ background: "var(--red-bg)" }}>
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-green-300" style={{ color: "#2e7d32" }}>
+          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-red-300" style={{ color: "#bf0000" }}>
             Dubai Tourist E-Visa
           </h2>
           <h3 className="text-xl md:text-2xl font-bold text-gray-800 mt-4 mb-4">Get Dubai Visa easier &amp; faster</h3>
@@ -357,7 +374,7 @@ export default function HomePage() {
       {/* ── DUBAI DELIGHTS ───────────────────────────────── */}
       <section className="bg-white py-12 md:py-16 px-4 md:px-6">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#2e7d32" }}>
+          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#bf0000" }}>
             Dubai Delights — To Steer Your Next Vacation
           </h2>
           <div className="mt-4 text-sm text-gray-700 space-y-4 leading-relaxed">
@@ -383,7 +400,7 @@ export default function HomePage() {
       {/* ── THINGS TO DO ON ARRIVAL ──────────────────────── */}
       <section className="py-12 md:py-16 px-4 md:px-6" style={{ background: "#f5f5f5" }}>
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-300" style={{ color: "#2e7d32" }}>
+          <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-300" style={{ color: "#bf0000" }}>
             Things to Be Done on Arrival in Dubai
           </h2>
           <ul className="mt-4 space-y-3 text-sm text-gray-700">
@@ -395,7 +412,7 @@ export default function HomePage() {
               "Keep in mind all the rules and regulations laid down by the government.",
             ].map((item, i) => (
               <li key={i} className="flex items-start gap-3">
-                <span className="flex-shrink-0 w-5 h-5 rounded-full text-white text-[10px] font-black flex items-center justify-center mt-0.5" style={{ background: "#2e7d32" }}>
+                <span className="flex-shrink-0 w-5 h-5 rounded-full text-white text-[10px] font-black flex items-center justify-center mt-0.5" style={{ background: "#bf0000" }}>
                   {i + 1}
                 </span>
                 <span>{item}</span>
@@ -409,7 +426,7 @@ export default function HomePage() {
       <section className="bg-white py-12 md:py-16 px-4 md:px-6">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-start">
           <div>
-            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#2e7d32" }}>
+            <h2 className="text-lg md:text-xl font-black uppercase mb-1 pb-2 border-b-2 border-gray-200" style={{ color: "#bf0000" }}>
               Dubai — The Lovechild of the United Arab Emirates
             </h2>
             <div className="mt-4 text-sm text-gray-700 space-y-4 leading-relaxed">

@@ -33,7 +33,7 @@ export default function Navbar() {
             {/* Circular badge logo */}
             <div
               className="w-14 h-14 rounded-full flex flex-col items-center justify-center border-4 shadow-md flex-shrink-0"
-              style={{ background: "linear-gradient(135deg,#1b5e20,#2e7d32)", borderColor: "#1b5e20" }}
+              style={{ background: "linear-gradient(135deg,#8c0000,#bf0000)", borderColor: "#8c0000" }}
             >
               {/* Dhow boat icon */}
               <svg viewBox="0 0 40 30" className="w-7 h-7 fill-white opacity-90">
@@ -45,7 +45,7 @@ export default function Navbar() {
               <span className="text-white text-[8px] font-black tracking-widest leading-none mt-0.5">UAE VISA</span>
             </div>
             <div className="leading-none hidden sm:block">
-              <span className="block text-[15px] font-black" style={{ color: "#2e7d32" }}>UAEVisa</span>
+              <span className="block text-[15px] font-black" style={{ color: "#bf0000" }}>UAEVisa</span>
               <span className="block text-[11px] font-semibold text-gray-400 tracking-wide">UAE VISA SPECIALISTS</span>
             </div>
           </Link>
@@ -58,12 +58,11 @@ export default function Navbar() {
                 <Link
                   key={l.href}
                   href={l.href}
-                  className={`px-6 py-2.5 rounded-full transition-colors whitespace-nowrap ${
-                    active
-                      ? "text-white shadow-md"
-                      : "hover:text-green-700"
-                  }`}
-                  style={active ? { background: "#2e7d32" } : undefined}
+                  className={`px-6 py-2.5 rounded-full transition-colors whitespace-nowrap ${active
+                    ? "text-white shadow-md"
+                    : "hover:text-red-700"
+                    }`}
+                  style={active ? { background: "#bf0000" } : undefined}
                 >
                   {l.label}
                 </Link>
@@ -76,7 +75,7 @@ export default function Navbar() {
               onMouseEnter={() => setVisaOpen(true)}
               onMouseLeave={() => setVisaOpen(false)}
             >
-              <button className="flex items-center gap-1 px-4 py-2 hover:text-green-700 transition-colors cursor-pointer whitespace-nowrap">
+              <button className="flex items-center gap-1 px-4 py-2 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap">
                 Visa Types <ChevronDown className="h-3.5 w-3.5" />
               </button>
               {visaOpen && (
@@ -85,7 +84,7 @@ export default function Navbar() {
                     <Link
                       key={l.href}
                       href={l.href}
-                      className="block px-4 py-3 text-xs text-gray-600 hover:bg-green-50 hover:text-green-800 border-b border-gray-100 transition-colors"
+                      className="block px-4 py-3 text-xs text-gray-600 hover:bg-red-50 hover:text-red-800 border-b border-gray-100 transition-colors"
                     >
                       {l.label}
                     </Link>
@@ -94,11 +93,11 @@ export default function Navbar() {
               )}
             </div>
 
-            <Link href="/apply" className="px-4 py-2 hover:text-green-700 transition-colors whitespace-nowrap">
+            <Link href="/apply" className="px-4 py-2 hover:text-red-700 transition-colors whitespace-nowrap">
               Visa Application Form
             </Link>
 
-            <Link href="/#faq" className="px-4 py-2 hover:text-green-700 transition-colors whitespace-nowrap">
+            <Link href="/#faq" className="px-4 py-2 hover:text-red-700 transition-colors whitespace-nowrap">
               Contact Us
             </Link>
           </div>
@@ -110,7 +109,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:flex items-center gap-2 text-white text-[13px] font-medium px-5 py-2.5 rounded-full shadow-md transition-transform hover:scale-105"
-              style={{ background: "#25a244" }}
+              style={{ background: "#59d65fff" }}
             >
               {/* WhatsApp SVG icon */}
               <svg viewBox="0 0 24 24" className="w-6 h-6 fill-white flex-shrink-0">
@@ -147,7 +146,7 @@ export default function Navbar() {
                   key={l.href}
                   href={l.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block py-2 text-xs text-gray-500 hover:text-green-700"
+                  className="block py-2 text-xs text-gray-500 hover:text-red-700"
                 >
                   • {l.label}
                 </Link>

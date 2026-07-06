@@ -22,7 +22,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
     <div className="min-h-screen flex items-center justify-center bg-gray-50">
       <div className="text-center">
         <h1 className="text-2xl font-bold mb-4">Visa type not found</h1>
-        <Link href="/" className="text-green-700 hover:underline">Return to Home</Link>
+        <Link href="/" className="text-red-700 hover:underline">Return to Home</Link>
       </div>
     </div>
   );
@@ -47,7 +47,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
       <div className="relative w-full h-[250px] md:h-[350px] flex items-center justify-center bg-gray-900 overflow-hidden">
         {/* Fallback pattern since we don't have an airplane image */}
         <div className="absolute inset-0 opacity-40 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] mix-blend-overlay"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-green-900/80 to-[#1c2237]/80"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-red-900/80 to-[#1c2237]/80"></div>
         
         <div className="relative z-10 w-full max-w-7xl mx-auto px-6 h-full flex flex-col justify-between py-6">
           <div className="flex justify-between items-start text-white text-sm md:text-base font-bold tracking-widest uppercase">
@@ -61,7 +61,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
             <div className="flex items-center justify-center gap-4 text-white text-sm font-bold">
               <span>Express service also available</span>
               <span className="opacity-50">|</span>
-              <Link href={`/apply?visaType=${data.value}`} className="bg-[#2e7d32] hover:bg-green-600 px-6 py-2.5 rounded shadow-lg transition-colors">
+              <Link href={`/apply?visaType=${data.value}`} className="bg-[#bf0000] hover:bg-red-600 px-6 py-2.5 rounded shadow-lg transition-colors">
                 Apply Now
               </Link>
             </div>
@@ -73,7 +73,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
         
         {/* Introduction */}
         <section className="bg-white p-8 md:p-10 rounded-xl shadow-sm border border-gray-100">
-          <h2 className="text-2xl font-bold mb-4" style={{ color: "#2e7d32" }}>Introduction</h2>
+          <h2 className="text-2xl font-bold mb-4" style={{ color: "#bf0000" }}>Introduction</h2>
           <div className="space-y-4 text-gray-700 leading-relaxed font-medium">
             <p>
               A {data.duration} Dubai visa is a great way to explore the city for first-time visitors. This visa lets you stay in Dubai for up to {data.duration} consecutive days and is valid for a {data.entry.toLowerCase()}. It's important to note that you cannot extend this visa, so make sure you plan your trip accordingly. Out here you everything you need to know about the {data.duration} Dubai visa.
@@ -109,22 +109,22 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
 
         {/* Step-by-Step */}
         <section className="bg-white p-8 md:p-10 rounded-xl shadow-sm border border-gray-100">
-          <h2 className="text-2xl font-bold mb-6" style={{ color: "#2e7d32" }}>
+          <h2 className="text-2xl font-bold mb-6" style={{ color: "#bf0000" }}>
             How do I apply for a {data.duration} {data.entry} Dubai Visa?
           </h2>
           <p className="text-gray-700 mb-8 font-medium">An applicant has to take up the following steps:</p>
           
           <div className="space-y-10">
             <div>
-              <h3 className="font-bold text-lg mb-1" style={{ color: "#2e7d32" }}>Step - 1</h3>
+              <h3 className="font-bold text-lg mb-1" style={{ color: "#bf0000" }}>Step - 1</h3>
               <p className="text-gray-700">Click on the Dubai Visa Application Form tab in the menu or the "Apply Now" button.</p>
             </div>
             <div>
-              <h3 className="font-bold text-lg mb-1" style={{ color: "#2e7d32" }}>Step - 2</h3>
+              <h3 className="font-bold text-lg mb-1" style={{ color: "#bf0000" }}>Step - 2</h3>
               <p className="text-gray-700">Fill in the information with authentic information. Upload documents as passport copy and colour photograph. Press the Add More Applicant button to add more members to the application. Then, click on the Submit Application tab.</p>
             </div>
             <div>
-              <h3 className="font-bold text-lg mb-1" style={{ color: "#2e7d32" }}>Step - 3</h3>
+              <h3 className="font-bold text-lg mb-1" style={{ color: "#bf0000" }}>Step - 3</h3>
               <p className="text-gray-700">Make payments via visa card, debit card, or credit card and receive a confirmation of submission of the application on the registered email id.</p>
             </div>
           </div>
@@ -167,7 +167,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
 
         {/* Conclusion */}
         <section className="bg-gray-100 p-8 rounded-xl border border-gray-200">
-          <h2 className="text-xl font-bold mb-3" style={{ color: "#2e7d32" }}>Conclusion</h2>
+          <h2 className="text-xl font-bold mb-3" style={{ color: "#bf0000" }}>Conclusion</h2>
           <p className="text-gray-700 leading-relaxed font-medium">
             The {data.duration} Dubai visa is a great way to explore everything the city offers. With this visa, you'll have plenty of time to visit top attractions like the Burj Khalifa, take a shopping spree on The Dubai Mall, and explore the city's vibrant nightlife. Make sure to apply for your visa online and comply with all the requirements so you can enjoy your time in Dubai without any hassle.
           </p>
@@ -178,7 +178,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
           <div className="overflow-hidden border border-gray-200 rounded-lg shadow-sm">
             <table className="w-full text-left bg-white">
               <thead>
-                <tr style={{ background: "#2e7d32" }}>
+                <tr style={{ background: "#bf0000" }}>
                   <th className="px-6 py-4 text-white font-bold uppercase text-sm tracking-wide">SERVICE TYPE</th>
                   <th className="px-6 py-4 text-white font-bold uppercase text-sm tracking-wide">REGULAR VISA</th>
                 </tr>
@@ -207,7 +207,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
             <Link
               href={`/apply?visaType=${data.value}`}
               className="inline-block px-12 py-4 rounded text-white font-bold text-lg shadow-md hover:shadow-xl transition-all"
-              style={{ background: "#2e7d32" }}
+              style={{ background: "#bf0000" }}
             >
               Apply Now
             </Link>
@@ -216,7 +216,7 @@ export default function VisaTypePage({ params }: { params: Promise<{ type: strin
 
         {/* FAQ Accordion */}
         <section className="border-t border-gray-200 pt-12">
-          <h2 className="text-2xl font-bold mb-8 uppercase tracking-wide text-center" style={{ color: "#2e7d32" }}>
+          <h2 className="text-2xl font-bold mb-8 uppercase tracking-wide text-center" style={{ color: "#bf0000" }}>
             {data.titleCaps} ONLINE DUBAI VISA - FREQUENTLY ASKED QUESTIONS
           </h2>
           <div className="space-y-3 max-w-3xl mx-auto">
