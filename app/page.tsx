@@ -274,7 +274,7 @@ export default function HomePage() {
           <div className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
             <div className="relative w-full flex-1 min-h-[280px] md:min-h-[320px]">
               <Image
-                src="/dubai-hero.jpg"
+                src="/dubai-flag.jpg"
                 alt="Dubai skyline"
                 fill
                 className="object-cover"
@@ -352,7 +352,15 @@ export default function HomePage() {
             </ul>
           </div>
           <div className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
-            <img src="/dubai-hero.jpg" alt="E-Visa" className="w-full h-56 md:h-72 object-cover object-top" style={{ filter: "saturate(0.5)" }} />
+            <div className="relative w-full flex-1 min-h-[280px] md:min-h-[320px]">
+              <Image
+                src="/UAE DESIGN.jpg"
+                alt="Dubai skyline"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 45vw"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -437,7 +445,15 @@ export default function HomePage() {
             </div>
           </div>
           <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-100">
-            <img src="/dubai-hero.jpg" alt="Burj Khalifa, Dubai" className="w-full h-64 md:h-80 object-cover object-top" />
+            <div className="relative w-full flex-1 min-h-[280px] md:min-h-[320px]">
+              <Image
+                src="/plane.jpg"
+                alt="Dubai skyline"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 45vw"
+              />
+            </div>
             <div className="bg-gray-50 p-4 border-t border-gray-100">
               <p className="text-xs text-gray-500 text-center font-semibold">Burj Khalifa · Downtown Dubai, UAE</p>
             </div>
